@@ -1,5 +1,5 @@
 ---
-title: Record collection buyer Oakham: selling your records in Leicestershire
+title: Record collection buyer Oakham: selling your records to Pink Moon Records
 seoTitle: Record Collection Buyer Oakham | Pink Moon Records
 date: 2026-12-03
 image: /images/record-shop-crates.webp
@@ -7,7 +7,7 @@ imageAlt: A record shop aisle lined with bins of vinyl, with soul and Motown div
 description: Record collection buyer Oakham. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records there.
 ---
 
-If you want a record collection buyer Oakham, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Oakham is listed here as Leicestershire, about 18.9 miles south of Bottesford in a straight line. Melton Mowbray is also south, and closer. I buy record collections within about 30 miles of Bottesford, and Oakham is inside that. For a good collection I will travel any distance. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
+If you want a record collection buyer Oakham, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Oakham is about 18.9 miles south of Bottesford in a straight line. Melton Mowbray is also south, and closer. I buy record collections within about 30 miles of Bottesford, and Oakham is inside that. For a good collection I will travel any distance. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
 
 [Oakham](/sell-vinyl-records/oakham/) already has a short page, for selling vinyl records in the town. This note is for a whole collection, when you want one person to look at the lot. There is no counter. I come to the house.
 
