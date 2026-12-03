@@ -1,5 +1,5 @@
 ---
-title: Looking for a record collection buyer Oakham
+title: Record collection buyer Oakham: selling your records in Leicestershire
 seoTitle: Record Collection Buyer Oakham | Pink Moon Records
 date: 2026-12-03
 image: /images/record-shop-crates.webp
