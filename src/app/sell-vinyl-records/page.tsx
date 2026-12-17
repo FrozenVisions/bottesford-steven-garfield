@@ -1,13 +1,17 @@
 import type { Metadata } from "next"
 import Link from "next/link"
+import { EmailLink } from "@/components/email-link"
+import { EnquiryForm } from "@/components/enquiry-form"
 import { SiteFooter, SiteHeader } from "@/components/site-chrome"
+import { buttonVariants } from "@/components/ui/button"
 import { placeSlug, townPages } from "@/lib/places"
 import { absoluteUrl, contact, site } from "@/lib/site"
 import { socialMetadata } from "@/lib/social"
+import { cn } from "cn"
 
 const title = "Sell Vinyl Records in These Places | Pink Moon Records"
 const description =
-  "I am Steven Gee of Pink Moon Records in Bottesford. These are the places I will come to, to view a vinyl collection at your home. 1960s and 1970s rock, and other records."
+  "Sell your vinyl records near Bottesford. Steven Gee of Pink Moon Records buys collections at your home, within 50 miles, including Nottingham, Lincoln and Grantham."
 
 export const metadata: Metadata = {
   ...socialMetadata({
@@ -72,19 +76,23 @@ export default function SellVinylRecordsPage() {
 
         <section className="flex max-w-3xl flex-col gap-4">
           <h1 className="text-4xl leading-[1.05] text-balance uppercase sm:text-5xl">
-            Sell vinyl records
+            Sell your vinyl records
           </h1>
           <p className="text-lg leading-8 text-muted-foreground">
             I am Steven Gee. Pink Moon Records is just me, at home in {site.place}, {site.postcode}.
-            There is no shop. If you want to sell vinyl records, I will come to your home and view them.
+            There is no shop. I buy vinyl record collections and I come to your home.
           </p>
           <p className="leading-7 text-muted-foreground">
-            Rock from the nineteen-sixties and seventies is what I have loved longest. Other records
-            are welcome too. These are the places with their own page, nearest to Bottesford first.
-            I cover the villages around them as well. Anywhere nearby is fine for a few records, and
-            I will travel any distance for a good collection. If the house is in Bottesford itself,
-            start from the <Link href="/" className="underline underline-offset-4">home page</Link>.
+            I buy within about 50 miles of Bottesford. These pages run from the villages nearby out to Derby, Peterborough, Mansfield, Boston, Spalding, Chesterfield and Worksop, as well as Nottingham, Leicester, Lincoln and the towns between. I cover the villages around them as well. Anywhere nearby is fine for a few records, and I will travel any distance for a good collection. If the house is in Bottesford itself, start from the <Link href="/" className="underline underline-offset-4">home page</Link>.
           </p>
+          <div className="flex flex-col gap-2 sm:flex-row">
+            <a href="#contact" className={cn(buttonVariants({ size: "lg" }), "h-11 px-4 text-sm")}>
+              Get a quote
+            </a>
+            <a href={contact.phoneHref} className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-4 text-sm")}>
+              Call {contact.phoneDisplay}
+            </a>
+          </div>
         </section>
 
         <ul className="flex flex-wrap gap-3">
@@ -101,21 +109,23 @@ export default function SellVinylRecordsPage() {
           ))}
         </ul>
 
-        <section className="max-w-3xl">
-          <h2 className="text-3xl">Email me, or ring</h2>
-          <p className="mt-4 leading-7 text-muted-foreground">
-            Email is best:{" "}
-            <a className="text-foreground underline decoration-primary underline-offset-4 break-all" href={`mailto:${contact.email}`}>
-              {contact.email}
-            </a>
-            . I am happy to take a phone call too, on{" "}
-            <a className="text-foreground underline decoration-primary underline-offset-4" href={contact.phoneHref}>
-              {contact.phoneDisplay}
-            </a>
-            . Give me a rough idea of what is in the collection, or attach a few photos to the email.
-            No full list is needed, as I can come round and look. Tell me the place. My card is also
-            on the notice board at {site.hall}.
-          </p>
+        <section id="contact" className="grid grid-cols-1 gap-8 [&>*]:min-w-0 rounded-3xl border border-border bg-card p-5 sm:p-8 lg:grid-cols-[0.8fr_1.2fr]">
+          <div>
+            <h2 className="text-3xl">Get a quote</h2>
+            <p className="mt-4 leading-7 text-muted-foreground">
+              Tell me the place. A short note is enough. No full list is needed, as I can come round and look. My card is also on the notice board at {site.hall}.
+            </p>
+            <p className="mt-3 leading-7">
+              <a className="underline decoration-primary underline-offset-4" href={contact.phoneHref}>
+                Call {contact.phoneDisplay}
+              </a>
+              <br />
+              <EmailLink />
+            </p>
+          </div>
+          <div className="min-w-0 border border-border bg-background p-4 sm:p-7">
+            <EnquiryForm defaultPlace="Bottesford" pageLabel="Places" pagePath="/sell-vinyl-records/" />
+          </div>
         </section>
       </main>
       <SiteFooter />

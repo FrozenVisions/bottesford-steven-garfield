@@ -1,13 +1,22 @@
 const steps = [
-  { title: "Email me", text: "Email is best, though I am happy to take a phone call." },
-  { title: "A rough idea or a few photos", text: "Tell me roughly what is in the collection, or attach a few photos. No full list is needed." },
-  { title: "I come to you", text: "I come and view your records in the comfort of your own home. Any situation or quantity always considered." },
+  {
+    title: "Tell me what you have",
+    text: "A short note is enough. Fifty rock LPs in Grantham, a shelf of soul, or boxes from a clearance. Leave a phone number or an email.",
+  },
+  {
+    title: "I make a fair offer",
+    text: "I look at the records and tell you what I can pay. You do not need a full list before I come.",
+  },
+  {
+    title: "I visit, and I pay you there",
+    text: "Within 50 miles of Bottesford I come to your home. If you accept, I pay cash or by bank transfer on the spot.",
+  },
 ]
 
 export function HowItWorks() {
   return (
     <section aria-labelledby="how" className="rounded-3xl bg-[#1a2c22] px-5 py-10 text-[#faf6ee] sm:px-8">
-      <h2 id="how" className="text-3xl uppercase tracking-wide text-[#f3c6d4] sm:text-4xl">How it works</h2>
+      <h2 id="how" className="text-3xl uppercase tracking-wide text-[#f3c6d4] sm:text-4xl">How selling works</h2>
       <ol className="mt-6 grid gap-6 md:grid-cols-3">
         {steps.map(({ title, text }, i) => (
           <li key={title} className="flex flex-col gap-3 rounded-2xl bg-[#faf6ee] p-5 text-[#1a2418]">

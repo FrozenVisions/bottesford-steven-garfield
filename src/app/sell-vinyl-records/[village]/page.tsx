@@ -7,7 +7,9 @@ import { SiteHeader } from "@/components/site-chrome"
 import { HowItWorks } from "@/components/how-it-works"
 import { notFound } from "next/navigation"
 import { Suspense } from "react"
+import { EmailLink } from "@/components/email-link"
 import { EnquiryForm } from "@/components/enquiry-form"
+import { MobileActions } from "@/components/mobile-actions"
 import { buttonVariants } from "@/components/ui/button"
 import { nearbyTowns, placeBySlug, placeSlug, townPages } from "@/lib/places"
 import { placeTitle } from "@/lib/place-meta"
@@ -142,23 +144,23 @@ async function VillageContent({ params }: { params: Promise<{ village: string }>
               {place.name} · {place.county}
             </p>
             <h1 className="text-2xl leading-[1.1] text-balance uppercase sm:text-4xl">
-              Selling vinyl records in {place.name}?
+              Sell your vinyl records in {place.name}
             </h1>
-            <p className="text-base leading-6 text-muted-foreground"><RichText text={lede} /></p>
-            {second && !second.startsWith("## ") ? (
-              <p className="text-base leading-6 text-muted-foreground"><RichText text={second} /></p>
-            ) : null}
             <div className="flex flex-col gap-2 sm:flex-row">
-              <a href={`mailto:${contact.email}`} className={cn(buttonVariants({ size: "lg" }), "h-10 px-4 text-sm")}>
-                Email me
+              <a href="#contact" className={cn(buttonVariants({ size: "lg" }), "h-10 px-4 text-sm")}>
+                Sell your records
               </a>
               <a
                 href={contact.phoneHref}
                 className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-10 px-4 text-sm")}
               >
-                Or call {contact.phoneDisplay}
+                Call {contact.phoneDisplay}
               </a>
             </div>
+            <p className="text-base leading-6 text-muted-foreground"><RichText text={lede} /></p>
+            {second && !second.startsWith("## ") ? (
+              <p className="text-base leading-6 text-muted-foreground"><RichText text={second} /></p>
+            ) : null}
           </section>
           <Photo src="/images/holding-record.webp" alt="Someone holding a record from a home collection" className="aspect-[4/5] w-full rounded-2xl object-cover" />
         </div>
@@ -210,23 +212,24 @@ async function VillageContent({ params }: { params: Promise<{ village: string }>
 
         <section id="contact" className="grid grid-cols-1 gap-8 [&>*]:min-w-0 rounded-3xl border border-border bg-card p-5 sm:p-8 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <h2 className="text-3xl sm:text-4xl">Email me, or ring</h2>
+            <h2 className="text-3xl sm:text-4xl">Get a quote</h2>
             <p className="mt-4 leading-7 text-muted-foreground">
-              Email is best:{" "}
-              <a className="text-foreground underline decoration-primary underline-offset-4 break-all" href={`mailto:${contact.email}`}>
-                {contact.email}
+              Tell me the records are in {place.name}. A short note is enough. No full list is needed, as I can come round and look. My card is also on the notice board at {site.hall}.
+            </p>
+            <p className="mt-3 leading-7">
+              <a className="underline decoration-primary underline-offset-4" href={contact.phoneHref}>
+                Call {contact.phoneDisplay}
               </a>
-              . I am happy to take a phone call too, on{" "}
-              <a className="text-foreground underline decoration-primary underline-offset-4" href={contact.phoneHref}>
-                {contact.phoneDisplay}
-              </a>
-              . Give me a rough idea of what is in the collection, or attach a
-              few photos to the email. No full list is needed, as I can come
-              round and look. Tell me you are in {place.name}. My card is also on the notice board at {site.hall}.
+              <br />
+              <EmailLink />
             </p>
           </div>
           <div className="border border-border bg-card p-4 sm:p-7">
-            <EnquiryForm />
+            <EnquiryForm
+              defaultPlace={place.name}
+              pageLabel={place.name}
+              pagePath={`/sell-vinyl-records/${village}/`}
+            />
           </div>
         </section>
       </main>
@@ -248,11 +251,7 @@ async function VillageContent({ params }: { params: Promise<{ village: string }>
         </div>
       </footer>
 
-      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-border bg-background/95 p-3 backdrop-blur sm:hidden">
-        <a href={`mailto:${contact.email}`} className={cn(buttonVariants({ size: "lg" }), "h-12 w-full px-5 text-base")}>
-          Email me
-        </a>
-      </div>
+      <MobileActions quoteHref="#contact" />
     </>
   )
 }

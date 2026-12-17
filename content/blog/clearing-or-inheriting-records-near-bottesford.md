@@ -35,6 +35,8 @@ I am one man, buying records for myself. I will not ask you to bring them to a c
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
 
+If you would rather not open your own email app, use the [quote form](/#contact) and the note comes straight to me.
+
 When you write, tell me your location, and whether this is a house being cleared, a move to somewhere smaller, or records you have inherited. Give me a rough idea of what is there, or attach a few photos. That is enough for me to come and view them.
 
 I have also written about [selling a record collection](/blog/selling-a-record-collection-near-bottesford/).

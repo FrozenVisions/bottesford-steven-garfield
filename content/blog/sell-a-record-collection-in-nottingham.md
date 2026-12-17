@@ -2,6 +2,7 @@
 title: Getting ready to sell a record collection in Nottingham
 seoTitle: Sell a Record Collection in Nottingham | Pink Moon Records
 date: 2026-11-12
+place: nottingham
 image: /images/record-shelves.webp
 imageAlt: Shelves of vinyl records, some standing upright and some with the covers facing out
 description: How to sell a record collection in Nottingham. I am Steven Gee. Leave the records upright and together. I will come to your home and look at the records.
@@ -86,5 +87,7 @@ Before I come, this is enough:
 ## Email me first
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/nottingham/#contact) and the note comes straight to me.
 
 When you write, tell me where you are. Give me a rough idea of what is in the collection, or attach a few photos. No full list is needed, as I can come round and look.

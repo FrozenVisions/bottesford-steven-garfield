@@ -2,6 +2,7 @@
 title: How to sell vinyl records Newark
 seoTitle: How to Sell Vinyl Records Newark | Pink Moon Records
 date: 2026-11-16
+place: newark-on-trent
 image: /images/turntable-needle.webp
 imageAlt: A turntable needle on a spinning record
 description: How to sell vinyl records Newark. I am Steven Gee of Pink Moon Records. I buy vinyl record collections and will come to your home to view the records.
@@ -50,3 +51,5 @@ If the records belonged to someone else, you may not know the names on the label
 A useful email can be short. You can write that you want to sell vinyl records Newark, then give me a rough idea of what is there, or attach a few photos. Tell me your location. Newark is enough, or Newark-on-Trent, or the name of the village if that is where the house is. If this is a house being cleared, a move to somewhere smaller, or records you have inherited, say which it is. No full list is needed, as I can come round and look.
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford. I will not ask you to bring the records to a counter. There is no shop. I come to your home, and I view the records there.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/newark-on-trent/#contact) and the note comes straight to me.

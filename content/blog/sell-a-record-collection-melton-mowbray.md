@@ -2,6 +2,7 @@
 title: Before you sell a record collection Melton Mowbray
 seoTitle: Sell a Record Collection Melton Mowbray | Pink Moon Records
 date: 2026-11-23
+place: melton-mowbray
 image: /images/record-bins.webp
 imageAlt: Rows of vinyl records standing in bins, with more albums on the wall behind, by Mick Haupt on Pexels
 description: Sell a record collection Melton Mowbray. I am Steven Gee of Pink Moon Records. A house clearance, a move, or a relative's vinyl. I will view them at your home.
@@ -9,7 +10,7 @@ description: Sell a record collection Melton Mowbray. I am Steven Gee of Pink Mo
 
 If you want to sell a record collection Melton Mowbray, you do not have to finish clearing the house first. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves.
 
-Melton Mowbray is in Leicestershire, about 12.7 miles south of Bottesford in a straight line. It sits inside the roughly 30 miles where I buy record collections. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me. For a good collection I will travel any distance, and I have said so about Melton Mowbray in particular. A few boxes are still worth a note.
+Melton Mowbray is in Leicestershire, about 12.7 miles south of Bottesford in a straight line. It sits inside the roughly 50 miles where I buy record collections. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me. For a good collection I will travel any distance, and I have said so about Melton Mowbray in particular. A few boxes are still worth a note.
 
 ## What to do before you sell a record collection Melton Mowbray
 
@@ -66,5 +67,7 @@ This is enough:
 ## Email me first
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/melton-mowbray/#contact) and the note comes straight to me.
 
 You can write that you want to sell a record collection Melton Mowbray, then say whether it is a clearance, a move, or a relative's records, and attach a few photos. Use the [contact section on the home page](/#contact), or the page for [selling vinyl records in Melton Mowbray](/sell-vinyl-records/melton-mowbray/). I will not ask you to bring the records to a counter. There is no shop. I come to your home, and I view the records there.

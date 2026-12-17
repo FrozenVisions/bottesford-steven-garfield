@@ -8,9 +8,11 @@ export type EnquiryInput = {
   collection: string
 }
 
+export type EnquiryField = "name" | "phone" | "email" | "village" | "collection" | "contact"
+
 export type EnquiryResult =
   | { ok: true; village: string }
-  | { ok: false; message: string; field?: "name" | "phone" | "email" | "village" | "collection" }
+  | { ok: false; message: string; field?: EnquiryField }
 
 const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
@@ -29,11 +31,18 @@ export function validateEnquiry(input: EnquiryInput): EnquiryResult {
   }
 
   const digits = phone.replace(/\D/g, "")
-  if (digits.length < 10 || digits.length > 15) {
+  if (!digits && !email) {
+    return {
+      ok: false,
+      field: "contact",
+      message: "Leave a phone number or an email, so I can reply.",
+    }
+  }
+  if (phone && (digits.length < 10 || digits.length > 15)) {
     return {
       ok: false,
       field: "phone",
-      message: "Please leave a number I can ring.",
+      message: "That phone number does not look complete.",
     }
   }
 
@@ -47,11 +56,11 @@ export function validateEnquiry(input: EnquiryInput): EnquiryResult {
 
   const known = findPlace(village)
 
-  if (collection.length < 12) {
+  if (collection.length < 6) {
     return {
       ok: false,
       field: "collection",
-      message: "Tell me what you have. Sixties and seventies rock is what I come for first.",
+      message: "A short note is enough, such as 50 rock LPs in Grantham.",
     }
   }
   if (collection.length > 800) {
