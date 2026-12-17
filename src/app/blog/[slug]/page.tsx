@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { BlogEnquiry } from "@/components/blog-enquiry"
 import { SiteFooter, SiteHeader } from "@/components/site-chrome"
 import { assetPath, formatDate, getAllPosts, getPost } from "@/lib/blog"
 import { absoluteUrl, siteUrl } from "@/lib/site"
@@ -78,6 +79,7 @@ export default async function BlogPostPage(props: PageProps<"/blog/[slug]">) {
             <h1 className="text-4xl leading-[1.05] text-balance sm:text-5xl">{post.title}</h1>
             <p className="text-lg leading-8 text-muted-foreground">{post.description}</p>
           </header>
+          <BlogEnquiry place={post.place} />
           {post.image ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={assetPath(post.image)} alt={post.imageAlt ?? "The standing stones of Stonehenge under a wide sky, by Iryna Marienko on Unsplash"} className="w-full rounded-2xl object-cover" />
