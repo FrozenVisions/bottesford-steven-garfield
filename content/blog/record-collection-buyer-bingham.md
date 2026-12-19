@@ -5,6 +5,7 @@ date: 2026-12-07
 image: /images/holding-record.webp
 imageAlt: A person holding a vinyl album in its sleeve, with more records stacked on a shelf behind, by cottonbro studio on Pexels
 description: Record collection buyer Bingham. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records there.
+summary: If you want a record collection buyer in Bingham, I am Steven Gee of Pink Moon Records. I will come to your home and view the whole collection.
 ---
 
 If you want a record collection buyer Bingham, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Bingham is the town to the west of me. It is in Nottinghamshire, about 6.3 miles from Bottesford in a straight line. Radcliffe-on-Trent and Nottingham are further west again. I buy record collections within about 30 miles of Bottesford, and Bingham is inside that. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.

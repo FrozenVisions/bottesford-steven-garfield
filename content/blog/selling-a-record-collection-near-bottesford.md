@@ -5,6 +5,7 @@ date: 2026-11-04
 image: /images/druid-stones-sky.webp
 imageAlt: The standing stones of Stonehenge under a wide sky, by Iryna Marienko on Unsplash
 description: How to sell a vinyl record collection. I am Steven Gee of Pink Moon Records. I buy 1960s and 1970s rock, and other records, from the comfort of your home.
+summary: I buy vinyl record collections. I am Steven Gee of Pink Moon Records in Bottesford, NG13, and I come to your home to view the records.
 ---
 
 I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir, and I buy vinyl record collections.

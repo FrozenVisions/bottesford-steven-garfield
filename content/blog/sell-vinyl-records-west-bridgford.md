@@ -5,6 +5,7 @@ date: 2026-12-14
 image: /images/turntable-needle.webp
 imageAlt: A close-up of a turntable needle on a spinning vinyl record, by Stefan on Pexels
 description: If you sell vinyl records West Bridgford, I am Steven Gee of Pink Moon Records. Tell me about the collection. I will come to your home and view the records.
+summary: If you want to sell vinyl records in West Bridgford, the records can stay as they are. I am Steven Gee of Pink Moon Records, and I will come to your home to view them.
 ---
 
 If you want to sell vinyl records West Bridgford, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. I would rather view the records in your home than have them posted to me.

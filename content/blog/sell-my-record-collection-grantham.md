@@ -5,6 +5,7 @@ date: 2026-11-15
 image: /images/record-bins.webp
 imageAlt: Rows of vinyl records in boxes
 description: How to sell my record collection Grantham. I am Steven Gee of Pink Moon Records. I buy vinyl records and will come to your home to look at the collection.
+summary: If you want to sell a record collection in Grantham, I am Steven Gee of Pink Moon Records. I buy vinyl records and will come to your home to look at the collection.
 ---
 
 If you want to sell my record collection Grantham, you do not need a long clear-out first. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl records for my own shelves. I will come and see them in the comfort of your own home.

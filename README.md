@@ -27,9 +27,11 @@ The towns in `townPageNames` in `src/lib/places.ts` each have a page at `/sell-v
 
 - Each kept town has its own page at `/sell-vinyl-records/<place>/`, with its own title, description, canonical URL and structured data. `/sell-vinyl-records/` and those town pages are listed in `/sitemap.xml`. The redirected villages are not.
 - On GitHub Pages the old village URL is a small HTML file: a canonical link, an instant meta refresh, and `location.replace`, each pointing at the absolute town or home URL. There is no `noindex` tag, so Google can treat the file as a permanent redirect. The same file is written for `/bottesford-steven-garfield/`, the old project prefix. Hashed files that used to live under that prefix are not recreated.
-- Home page and village pages share `LocalBusiness`, `Service`, `FAQPage` and breadcrumb JSON-LD.
+- Home page and village pages share `LocalBusiness`, `Organization`, `WebSite`, `Service`, `FAQPage` and breadcrumb JSON-LD. Visible questions sit on the home page, each town page, and each blog post.
 - Keywords, the artist, style and label lists live in `src/lib/site.ts`.
 - Sitemap, canonical links and the share image use `https://pinkmoonrecords.co.uk`, which the Pages workflow sets as `NEXT_PUBLIC_SITE_URL`.
+- `/llms.txt` is a plain-text summary for AI crawlers. `/rss.xml` is the blog feed. `robots.txt` allows the usual crawlers and the named AI crawlers.
+- IndexNow: the key file is at the site root. After a page is added, changed or removed, run `npm run indexnow` or `npx tsx scripts/indexnow.ts <url>`.
 
 ## Putting it live on GitHub Pages
 

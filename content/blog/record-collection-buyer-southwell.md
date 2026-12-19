@@ -5,6 +5,7 @@ date: 2026-12-17
 image: /images/record-bins.webp
 imageAlt: Rows of vinyl records standing in bins, with more albums on the wall behind, by Mick Haupt on Pexels
 description: Record collection buyer Southwell. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records.
+summary: If the records are in Southwell, they can stay as they are. I am Steven Gee of Pink Moon Records in Bottesford, and I will come to your home to view them.
 ---
 
 If the records are in Southwell, they can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves.

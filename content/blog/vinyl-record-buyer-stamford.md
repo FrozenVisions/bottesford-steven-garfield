@@ -5,6 +5,7 @@ date: 2026-11-30
 image: /images/record-bins.webp
 imageAlt: Rows of vinyl records standing in bins, with more albums on the wall behind, by Mick Haupt on Pexels
 description: Vinyl record buyer Stamford. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records there.
+summary: If you want a vinyl record buyer in Stamford, the records can stay as they are. I am Steven Gee of Pink Moon Records, and I will come to your home to view the collection.
 ---
 
 If you want a vinyl record buyer Stamford, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Stamford is in Lincolnshire, about 24.1 miles south-east of Bottesford in a straight line. Oakham is closer to me, and more due south. I buy record collections within about 30 miles of Bottesford. Stamford is inside that. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
