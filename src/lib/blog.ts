@@ -8,6 +8,7 @@ export type BlogPost = {
   seoTitle?: string
   date: string
   description: string
+  summary: string
   image?: string
   imageAlt?: string
   html: string
@@ -36,8 +37,8 @@ export function getAllPosts(): BlogPost[] {
     .map((file) => {
       const { data, body } = parseFrontmatter(fs.readFileSync(path.join(blogDir, file), "utf8"))
       const slug = file.replace(/\.md$/, "")
-      if (!data.title || !data.date || !data.description) {
-        throw new Error(`content/blog/${file} needs title, date and description in its frontmatter`)
+      if (!data.title || !data.date || !data.description || !data.summary) {
+        throw new Error(`content/blog/${file} needs title, date, description and summary in its frontmatter`)
       }
       const title = data.seoTitle || `${data.title} | Pink Moon Records`
       if (title.length < 50 || title.length > 60) {
@@ -52,6 +53,7 @@ export function getAllPosts(): BlogPost[] {
         seoTitle: title,
         date: data.date,
         description: data.description,
+        summary: data.summary,
         image: data.image || undefined,
         imageAlt: data.imageAlt || undefined,
         html: marked.parse(body, { async: false }) as string,

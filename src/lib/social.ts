@@ -3,7 +3,7 @@ import type { Metadata } from "next"
 type SocialImage = { url: string; alt: string }
 
 const defaultImage: SocialImage = {
-  url: "/opengraph-image",
+  url: "/og-image.png",
   alt: "Pink Moon Records. I buy vinyl record collections.",
 }
 
@@ -24,7 +24,10 @@ export function socialMetadata(options: {
     title: options.title,
     description: options.description,
     ...(options.keywords ? { keywords: options.keywords } : {}),
-    alternates: { canonical: path },
+    alternates: {
+      canonical: path,
+      types: { "application/rss+xml": "/rss.xml" },
+    },
     openGraph: {
       title: options.title,
       description: options.description,

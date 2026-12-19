@@ -5,6 +5,7 @@ date: 2026-11-06
 image: /images/pink-moon.webp
 imageAlt: A very large pink full moon rising over a dark forest, by Maciek Sulkowski on Unsplash
 description: House clearance, or a collection you have inherited. I am Steven Gee of Pink Moon Records. I buy 1960s and 1970s rock vinyl, and other records, from your home.
+summary: If you are clearing a house or sorting records you have inherited, you do not need a full list first. I am Steven Gee, and I will come to your home to view the collection.
 ---
 
 If you are clearing a house, moving to somewhere smaller, or sorting records that a parent or relative left behind, you do not have to work out every sleeve before you speak to me.

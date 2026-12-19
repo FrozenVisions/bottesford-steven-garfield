@@ -5,6 +5,7 @@ date: 2026-11-19
 image: /images/holding-record.webp
 imageAlt: A person holding a vinyl album in its sleeve, with more records stacked on a shelf behind, by cottonbro studio on Pexels
 description: Record collection buyer Leicester. I am Steven Gee of Pink Moon Records. How to prepare vinyl before I visit your home, and what I look at in a collection.
+summary: If you are looking for a record collection buyer in Leicester, you can start with the records as they are. I am Steven Gee, and I will come to your home to view them.
 ---
 
 If you are looking for a record collection buyer Leicester, you can start with the records as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Leicester is in Leicestershire, about 25.3 miles south-west of Bottesford in a straight line. It is the furthest town on these pages, and it sits inside the roughly 30 miles where I buy record collections. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.

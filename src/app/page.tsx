@@ -1,4 +1,5 @@
 import { EnquiryForm } from "@/components/enquiry-form"
+import { FaqList } from "@/components/faq-list"
 import { SectionRule } from "@/components/druid-ornaments"
 import { SiteHeader } from "@/components/site-chrome"
 import { HowItWorks } from "@/components/how-it-works"
@@ -6,9 +7,10 @@ import { Photo } from "@/components/photo"
 import { PhotoCredits } from "@/components/photo-credits"
 import { buttonVariants } from "@/components/ui/button"
 import Link from "next/link"
+import { homeFaqs } from "@/lib/page-faqs"
 import { contactPlaces, placeSlug } from "@/lib/places"
 import { structuredData } from "@/lib/structured-data"
-import { contact, faqs, site, wanted } from "@/lib/site"
+import { contact, site, wanted } from "@/lib/site"
 import { cn } from "cn"
 
 const callClass = cn(
@@ -36,9 +38,9 @@ export default function Home() {
 
       <SiteHeader />
 
-      <main className="mx-auto flex w-full max-w-5xl flex-col gap-20 px-5 pt-5 pb-16 sm:pt-6 sm:pb-20">
+      <main className="mx-auto flex w-full max-w-5xl flex-col gap-20 px-5 pt-5 pb-28 sm:pt-6 sm:pb-20">
         <section className="grid items-center gap-4 rounded-3xl border border-border bg-card p-3 shadow-sm sm:gap-5 sm:p-4 md:grid-cols-[0.9fr_1.1fr]">
-          <Photo src="/images/record-bins.webp" alt="Rows of vinyl records in boxes" className="order-first aspect-[4/3] w-full rounded-2xl object-cover md:aspect-[4/5]" />
+          <Photo src="/images/record-bins.webp" alt="Rows of vinyl records in boxes" className="order-first aspect-[4/3] w-full rounded-2xl object-cover md:aspect-[4/5]" sizes="(min-width: 768px) 420px, 100vw" priority />
           <div className="flex flex-col gap-3">
             <h1 className="text-2xl leading-[1.1] text-balance uppercase sm:text-4xl">
               I buy vinyl collections
@@ -75,7 +77,7 @@ export default function Home() {
 
         <section className="grid gap-8 md:grid-cols-3" aria-label="What I buy">
           <article className="overflow-hidden rounded-2xl border-2 border-foreground bg-card">
-            <Photo src="/images/holding-record.webp" alt="Someone holding a record from a home collection" className="aspect-[4/3] w-full object-cover" />
+            <Photo src="/images/holding-record.webp" alt="Someone holding a record from a home collection" className="aspect-[4/3] w-full object-cover" sizes="(min-width: 768px) 320px, 100vw" />
             <div className="p-5">
             <h2 className="text-2xl uppercase">I come to you</h2>
             <p className="mt-3 leading-7 text-muted-foreground">
@@ -84,7 +86,7 @@ export default function Home() {
             </div>
           </article>
           <article className="overflow-hidden rounded-2xl border-2 border-foreground bg-card">
-            <Photo src="/images/turntable-needle.webp" alt="A turntable needle on a spinning record" className="aspect-[4/3] w-full object-cover" />
+            <Photo src="/images/turntable-needle.webp" alt="A turntable needle on a spinning record" className="aspect-[4/3] w-full object-cover" sizes="(min-width: 768px) 320px, 100vw" />
             <div className="p-5">
             <h2 className="text-2xl uppercase">1960s and 1970s rock</h2>
             <p className="mt-3 leading-7 text-muted-foreground">
@@ -95,7 +97,7 @@ export default function Home() {
             </div>
           </article>
           <article className="overflow-hidden rounded-2xl border-2 border-foreground bg-card">
-            <Photo src="/images/record-shelves.webp" alt="Shelves of records in many styles" className="aspect-[4/3] w-full object-cover" />
+            <Photo src="/images/record-shelves.webp" alt="Shelves of records in many styles" className="aspect-[4/3] w-full object-cover" sizes="(min-width: 768px) 320px, 100vw" />
             <div className="p-5">
             <h2 className="text-2xl uppercase">Whatever else belongs with me</h2>
             <p className="mt-3 leading-7 text-muted-foreground">
@@ -172,19 +174,7 @@ export default function Home() {
           </ul>
         </section>
 
-        <section>
-          <h2 className="text-3xl sm:text-4xl">What people ask me</h2>
-          <div className="mt-6 divide-y divide-border border-y border-border">
-            {faqs.map((item) => (
-              <details key={item.question} className="group py-4">
-                <summary className="cursor-pointer text-lg font-heading">
-                  {item.question}
-                </summary>
-                <p className="mt-3 max-w-3xl leading-7 text-muted-foreground">{item.answer}</p>
-              </details>
-            ))}
-          </div>
-        </section>
+        <FaqList items={homeFaqs()} />
 
         <section id="contact" className="grid grid-cols-1 gap-8 [&>*]:min-w-0 rounded-3xl border border-border bg-card p-5 sm:p-8 lg:grid-cols-[0.8fr_1.2fr]">
           <div>

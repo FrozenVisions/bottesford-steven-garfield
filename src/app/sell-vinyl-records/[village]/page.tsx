@@ -5,14 +5,17 @@ import { PhotoCredits } from "@/components/photo-credits"
 import { SectionRule } from "@/components/druid-ornaments"
 import { SiteHeader } from "@/components/site-chrome"
 import { HowItWorks } from "@/components/how-it-works"
+import { FaqList, faqJsonLd } from "@/components/faq-list"
 import { notFound } from "next/navigation"
 import { Suspense } from "react"
 import { EnquiryForm } from "@/components/enquiry-form"
 import { buttonVariants } from "@/components/ui/button"
 import { nearbyTowns, placeBySlug, placeSlug, townPages } from "@/lib/places"
 import { placeTitle } from "@/lib/place-meta"
+import { areaFaqs } from "@/lib/page-faqs"
 import { townCopy } from "@/lib/town-copy"
 import { absoluteUrl, contact, site } from "@/lib/site"
+import { breadcrumbNode } from "@/lib/structured-data"
 import { socialMetadata } from "@/lib/social"
 import { cn } from "cn"
 
@@ -92,6 +95,7 @@ async function VillageContent({ params }: { params: Promise<{ village: string }>
   const [lede, second, ...rest] = article.paragraphs
   const neighbours = nearbyTowns(place)
   const url = absoluteUrl(`/sell-vinyl-records/${village}`)
+  const faqs = areaFaqs(place.name, place.county)
 
   const data = {
     "@context": "https://schema.org",
@@ -105,14 +109,12 @@ async function VillageContent({ params }: { params: Promise<{ village: string }>
         areaServed: { "@type": "Place", name: `${place.name}, ${place.county}` },
         url,
       },
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Pink Moon Records", item: absoluteUrl("/") },
-          { "@type": "ListItem", position: 2, name: "Sell vinyl records", item: absoluteUrl("/sell-vinyl-records") },
-          { "@type": "ListItem", position: 3, name: `Sell vinyl records in ${place.name}`, item: url },
-        ],
-      },
+      breadcrumbNode([
+        { name: "Pink Moon Records", path: "/" },
+        { name: "Sell vinyl records", path: "/sell-vinyl-records" },
+        { name: `Sell vinyl records in ${place.name}`, path: `/sell-vinyl-records/${village}` },
+      ]),
+      faqJsonLd(faqs, url),
     ],
   }
 
@@ -121,7 +123,7 @@ async function VillageContent({ params }: { params: Promise<{ village: string }>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
       <SiteHeader />
 
-      <main className="mx-auto flex w-full max-w-5xl flex-col gap-14 px-5 pt-5 pb-16 sm:pt-6 sm:pb-20">
+      <main className="mx-auto flex w-full max-w-5xl flex-col gap-14 px-5 pt-5 pb-28 sm:pt-6 sm:pb-20">
         <nav aria-label="Breadcrumb" className="text-sm">
           <ol className="flex flex-wrap gap-2">
             <li>
@@ -160,7 +162,7 @@ async function VillageContent({ params }: { params: Promise<{ village: string }>
               </a>
             </div>
           </section>
-          <Photo src="/images/holding-record.webp" alt="Someone holding a record from a home collection" className="aspect-[4/5] w-full rounded-2xl object-cover" />
+          <Photo src="/images/holding-record.webp" alt="Someone holding a record from a home collection" className="aspect-[4/5] w-full rounded-2xl object-cover" sizes="(min-width: 768px) 360px, 100vw" priority />
         </div>
 
         <article className="flex max-w-3xl flex-col gap-4">
@@ -198,6 +200,8 @@ async function VillageContent({ params }: { params: Promise<{ village: string }>
             </li>
           </ul>
         </section>
+
+        <FaqList items={faqs} heading={`Questions about selling records in ${place.name}`} headingId="area-questions" />
 
         <SectionRule className="-my-6" />
         <figure>
