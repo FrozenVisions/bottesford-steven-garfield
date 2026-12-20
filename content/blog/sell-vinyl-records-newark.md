@@ -6,6 +6,7 @@ place: newark-on-trent
 image: /images/turntable-needle.webp
 imageAlt: A turntable needle on a spinning record
 description: How to sell vinyl records Newark. I am Steven Gee of Pink Moon Records. I buy vinyl record collections and will come to your home to view the records.
+summary: If you want to sell vinyl records in Newark, I am Steven Gee of Pink Moon Records. I buy vinyl record collections and will come to your home to view the records.
 ---
 
 If you want to sell vinyl records Newark, you do not need a long clear-out first. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl record collections for my own shelves. I will come and see them in the comfort of your own home.

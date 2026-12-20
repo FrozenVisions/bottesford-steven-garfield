@@ -4,6 +4,7 @@ import { SiteFooter, SiteHeader } from "@/components/site-chrome"
 import { buttonVariants } from "@/components/ui/button"
 import { formatDate, getAllPosts } from "@/lib/blog"
 import { contact } from "@/lib/site"
+import { breadcrumbNode } from "@/lib/structured-data"
 import { socialMetadata } from "@/lib/social"
 import { cn } from "cn"
 
@@ -23,10 +24,20 @@ export const metadata: Metadata = socialMetadata({
 
 export default function BlogIndex() {
   const posts = getAllPosts()
+  const data = {
+    "@context": "https://schema.org",
+    "@graph": [
+      breadcrumbNode([
+        { name: "Pink Moon Records", path: "/" },
+        { name: "Blog", path: "/blog" },
+      ]),
+    ],
+  }
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
       <SiteHeader />
-      <main className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-5 pt-10 pb-28 sm:pb-20">
+      <main className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-5 pt-10 pb-32 sm:pb-20">
         <nav aria-label="Breadcrumb" className="text-sm">
           <ol className="flex flex-wrap gap-2">
             <li><Link href="/" className="underline underline-offset-4">Home</Link></li>

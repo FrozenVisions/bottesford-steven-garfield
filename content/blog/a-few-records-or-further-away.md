@@ -5,6 +5,7 @@ date: 2026-11-09
 image: /images/stanton-drew-moon.webp
 imageAlt: The north-east circle at Stanton Drew under a bright moon at night, by Neil Owen
 description: A few records, played copies, or further away. Steven Gee of Pink Moon Records buys 1960s and 1970s rock vinyl in the Vale, Nottingham and Melton Mowbray.
+summary: A few records, played copies, or a house further away are still worth a note. I am Steven Gee of Pink Moon Records in Bottesford, NG13, and I come to your home to view the records.
 ---
 
 People often wait before they write to me. There might be only a few boxes. The sleeves might be scuffed, and the records played. Or the house might be in Nottingham or Melton Mowbray, and it feels awkward to ask someone in Bottesford to make the journey. If you are clearing a house, moving to somewhere smaller, or sorting records a parent or relative left behind, you can write anyway.

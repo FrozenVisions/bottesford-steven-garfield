@@ -6,6 +6,7 @@ place: oakham
 image: /images/record-shop-crates.webp
 imageAlt: A record shop aisle lined with bins of vinyl, with soul and Motown dividers along the right-hand side, by Mick Haupt on Pexels
 description: Record collection buyer Oakham. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records there.
+summary: If you want a record collection buyer in Oakham, I am Steven Gee of Pink Moon Records. I will come to your home and view the whole collection.
 ---
 
 If you want a record collection buyer Oakham, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Oakham is about 18.9 miles south of Bottesford in a straight line. Melton Mowbray is also south, and closer. I buy record collections within about 50 miles of Bottesford, and Oakham is inside that. For a good collection I will travel any distance. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.

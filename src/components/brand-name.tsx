@@ -18,6 +18,7 @@ function BrandMark() {
       height={960}
       alt=""
       decoding="async"
+      fetchPriority="high"
       className="h-auto w-[min(78vw,240px)] sm:w-[300px] md:w-[360px]"
     />
   )

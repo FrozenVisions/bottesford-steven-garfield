@@ -6,6 +6,7 @@ place: melton-mowbray
 image: /images/record-bins.webp
 imageAlt: Rows of vinyl records standing in bins, with more albums on the wall behind, by Mick Haupt on Pexels
 description: Sell a record collection Melton Mowbray. I am Steven Gee of Pink Moon Records. A house clearance, a move, or a relative's vinyl. I will view them at your home.
+summary: If you want to sell a record collection in Melton Mowbray, you do not have to finish clearing the house first. I am Steven Gee, and I will view the records at your home.
 ---
 
 If you want to sell a record collection Melton Mowbray, you do not have to finish clearing the house first. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves.

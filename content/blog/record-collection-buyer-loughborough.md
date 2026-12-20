@@ -6,6 +6,7 @@ place: loughborough
 image: /images/record-shelves.webp
 imageAlt: Shelves of vinyl records, some standing upright and some with the covers facing out, by Iryna Varanovich on Pexels
 description: Record collection buyer Loughborough. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records.
+summary: If you want a record collection buyer in Loughborough, the records can stay as they are. I am Steven Gee of Pink Moon Records, and I come to the house.
 ---
 
 If you want a record collection buyer Loughborough, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Loughborough is in Leicestershire, about 20.6 miles south-west of Bottesford in a straight line. I buy record collections within about 50 miles of Bottesford, and Loughborough is inside that. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.

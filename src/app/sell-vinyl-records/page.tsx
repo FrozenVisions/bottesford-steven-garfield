@@ -6,6 +6,7 @@ import { SiteFooter, SiteHeader } from "@/components/site-chrome"
 import { buttonVariants } from "@/components/ui/button"
 import { placeSlug, townPages } from "@/lib/places"
 import { absoluteUrl, contact, site } from "@/lib/site"
+import { breadcrumbNode } from "@/lib/structured-data"
 import { socialMetadata } from "@/lib/social"
 import { cn } from "cn"
 
@@ -35,17 +36,13 @@ export const metadata: Metadata = {
 
 export default function SellVinylRecordsPage() {
   const places = townPages()
-  const url = absoluteUrl("/sell-vinyl-records")
   const data = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: "Pink Moon Records", item: absoluteUrl("/") },
-          { "@type": "ListItem", position: 2, name: "Sell vinyl records", item: url },
-        ],
-      },
+      breadcrumbNode([
+        { name: "Pink Moon Records", path: "/" },
+        { name: "Sell vinyl records", path: "/sell-vinyl-records" },
+      ]),
       {
         "@type": "ItemList",
         name: "Places with a page",
@@ -63,7 +60,7 @@ export default function SellVinylRecordsPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }} />
       <SiteHeader />
-      <main className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-5 pt-5 pb-16 sm:pt-6 sm:pb-20">
+      <main className="mx-auto flex w-full max-w-5xl flex-col gap-10 px-5 pt-5 pb-28 sm:pt-6 sm:pb-20">
         <nav aria-label="Breadcrumb" className="text-sm">
           <ol className="flex flex-wrap gap-2">
             <li>

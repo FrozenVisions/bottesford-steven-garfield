@@ -6,6 +6,7 @@ place: nottingham
 image: /images/record-shelves.webp
 imageAlt: Shelves of vinyl records, some standing upright and some with the covers facing out
 description: How to sell a record collection in Nottingham. I am Steven Gee. Leave the records upright and together. I will come to your home and look at the records.
+summary: If you want to sell a record collection in Nottingham, you do not need a long clear-out first. I am Steven Gee, and I will come to your home and look at the records.
 ---
 
 If you want to sell a record collection in Nottingham, you do not need a long clear-out first. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. I will come and see the records in the comfort of your own home.
