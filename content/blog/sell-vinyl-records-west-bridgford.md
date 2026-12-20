@@ -2,6 +2,7 @@
 title: How to sell vinyl records West Bridgford
 seoTitle: How to sell vinyl records West Bridgford | Pink Moon Records
 date: 2026-12-14
+place: nottingham
 image: /images/turntable-needle.webp
 imageAlt: A close-up of a turntable needle on a spinning vinyl record, by Stefan on Pexels
 description: If you sell vinyl records West Bridgford, I am Steven Gee of Pink Moon Records. Tell me about the collection. I will come to your home and view the records.
@@ -10,7 +11,7 @@ summary: If you want to sell vinyl records in West Bridgford, the records can st
 
 If you want to sell vinyl records West Bridgford, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. I would rather view the records in your home than have them posted to me.
 
-West Bridgford is the main centre of Rushcliffe, in Nottinghamshire. The borough lies immediately south of the City of Nottingham and the River Trent. [Nottingham](/sell-vinyl-records/nottingham/) already has a short page. Nottingham is about 14.9 miles west of Bottesford in a straight line. I buy record collections within about 30 miles of Bottesford, and Nottingham is inside that. If the house is in West Bridgford, say so. I will come and see the records in the comfort of your own home. There is no counter. I come to the house.
+West Bridgford is the main centre of Rushcliffe, in Nottinghamshire. The borough lies immediately south of the City of Nottingham and the River Trent. [Nottingham](/sell-vinyl-records/nottingham/) already has a short page. Nottingham is about 14.9 miles west of Bottesford in a straight line. I buy record collections within about 50 miles of Bottesford, and Nottingham is inside that. If the house is in West Bridgford, say so. I will come and see the records in the comfort of your own home. There is no counter. I come to the house.
 
 ## What to tell me if you sell vinyl records West Bridgford
 
@@ -60,5 +61,7 @@ This is enough:
 ## Email me first
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/nottingham/#contact) and the note comes straight to me.
 
 You can write that you want to sell vinyl records West Bridgford, then give me a rough idea of what is there, or attach a few photos. Use the [contact section on the home page](/#contact), or the page for [selling vinyl records in Nottingham](/sell-vinyl-records/nottingham/). I will not ask you to bring the records to a counter. There is no shop. I come to your home, and I view the records there.

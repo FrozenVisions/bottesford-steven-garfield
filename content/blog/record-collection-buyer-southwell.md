@@ -2,6 +2,7 @@
 title: Looking for a record collection buyer Southwell
 seoTitle: Record Collection Buyer Southwell | Pink Moon Records
 date: 2026-12-17
+place: southwell
 image: /images/record-bins.webp
 imageAlt: Rows of vinyl records standing in bins, with more albums on the wall behind, by Mick Haupt on Pexels
 description: Record collection buyer Southwell. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records.
@@ -10,7 +11,7 @@ summary: If the records are in Southwell, they can stay as they are. I am Steven
 
 If the records are in Southwell, they can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves.
 
-Southwell is a minster and market town in the Newark and Sherwood district of Nottinghamshire. From Bottesford it is about 11.2 miles north-west, in a straight line. I buy record collections within about 30 miles of Bottesford, and Southwell is inside that. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
+Southwell is a minster and market town in the Newark and Sherwood district of Nottinghamshire. From Bottesford it is about 11.2 miles north-west, in a straight line. I buy record collections within about 50 miles of Bottesford, and Southwell is inside that. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
 
 [Southwell](/sell-vinyl-records/southwell/) already has a short page, for selling vinyl records in the town. This note is for a whole collection: a house being cleared, a move to somewhere smaller, or records a parent or relative left behind. There is no counter. I come to the house.
 
@@ -78,5 +79,7 @@ This is enough:
 ## Email me first
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/southwell/#contact) and the note comes straight to me.
 
 You can write that the records are in Southwell, then give me a rough idea of what is there, or attach a few photos. Use the [contact section on the home page](/#contact). I will not ask you to bring the records to a counter. There is no shop. I come to your home, and I view the records there.

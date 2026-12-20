@@ -2,13 +2,14 @@
 title: Looking for a record collection buyer Bingham
 seoTitle: Record Collection Buyer Bingham | Pink Moon Records
 date: 2026-12-07
+place: bingham
 image: /images/holding-record.webp
 imageAlt: A person holding a vinyl album in its sleeve, with more records stacked on a shelf behind, by cottonbro studio on Pexels
 description: Record collection buyer Bingham. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records there.
 summary: If you want a record collection buyer in Bingham, I am Steven Gee of Pink Moon Records. I will come to your home and view the whole collection.
 ---
 
-If you want a record collection buyer Bingham, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Bingham is the town to the west of me. It is in Nottinghamshire, about 6.3 miles from Bottesford in a straight line. Radcliffe-on-Trent and Nottingham are further west again. I buy record collections within about 30 miles of Bottesford, and Bingham is inside that. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
+If you want a record collection buyer Bingham, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Bingham is the town to the west of me. It is in Nottinghamshire, about 6.3 miles from Bottesford in a straight line. Radcliffe-on-Trent and Nottingham are further west again. I buy record collections within about 50 miles of Bottesford, and Bingham is inside that. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
 
 [Bingham](/sell-vinyl-records/bingham/) already has a short page, for selling vinyl records in the town. This note is for a whole collection, when you want one person to look at the lot. There is no counter. I come to the house.
 
@@ -55,5 +56,7 @@ This is enough:
 ## Email me first
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/bingham/#contact) and the note comes straight to me.
 
 You can write that you want a record collection buyer Bingham, then give me a rough idea of what is there, or attach a few photos. Use the [contact section on the home page](/#contact), or the page for [selling vinyl records in Bingham](/sell-vinyl-records/bingham/). I will not ask you to bring the records to a counter. There is no shop. I come to your home, and I view the records there.

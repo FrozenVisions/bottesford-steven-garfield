@@ -26,6 +26,8 @@ That is OK. I still may be interested in buying it, as I collect all kinds of mu
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528).
 
+If you would rather not open your own email app, use the [quote form](/#contact) and the note comes straight to me.
+
 - Email me at [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk), or call [07359 456528](tel:+447359456528).
 - My card is also on the Post Office notice board in the High Street, Bottesford.
 

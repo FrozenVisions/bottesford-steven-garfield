@@ -1,6 +1,7 @@
 import Link from "next/link"
 import { BrandName } from "@/components/brand-name"
 import { ContactStrip } from "@/components/contact-strip"
+import { MobileActions } from "@/components/mobile-actions"
 import { PhotoCredits } from "@/components/photo-credits"
 import { buttonVariants } from "@/components/ui/button"
 import { contact, site } from "@/lib/site"
@@ -22,9 +23,9 @@ export function SiteHeader() {
               Blog
             </Link>
           </nav>
-          <a href={`mailto:${contact.email}`} className={cn(buttonVariants({ size: "lg" }), "hidden h-9 px-3.5 text-sm sm:inline-flex")}>
-            Email me
-          </a>
+          <Link href="/#contact" className={cn(buttonVariants({ size: "lg" }), "hidden h-9 px-3.5 text-sm sm:inline-flex")}>
+            Sell your records
+          </Link>
         </div>
       </div>
     </header>
@@ -51,11 +52,7 @@ export function SiteFooter() {
           <p className="max-w-3xl leading-6"><PhotoCredits /></p>
         </div>
       </footer>
-      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-border bg-background/95 p-3 backdrop-blur sm:hidden">
-        <a href={`mailto:${contact.email}`} className={cn(buttonVariants({ size: "lg" }), "h-12 w-full px-5 text-base")}>
-          Email me
-        </a>
-      </div>
+      <MobileActions quoteHref="/#contact" />
     </>
   )
 }

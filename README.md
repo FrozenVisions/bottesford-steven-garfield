@@ -17,7 +17,7 @@ Open [http://127.0.0.1:47221](http://127.0.0.1:47221).
 
 Phone and email live in `src/lib/site.ts`. Changing them updates the page, the call button, and the local-business listing used by search engines.
 
-Notes left through the form are written to `data/enquiries.json` on the machine running the site. That file is not committed.
+The form sends the note to Steven with [FormSubmit](https://formsubmit.co/ajax/diotima2003@yahoo.co.uk). It works on the static GitHub Pages build. A phone number or an email address is enough. The old local `data/enquiries.json` file is not used.
 
 ## The area pages
 
@@ -41,7 +41,7 @@ The repo includes `.github/workflows/pages.yml`. Once this code is in a GitHub r
 2. Push to `main` (or run the workflow from the **Actions** tab).
 3. The workflow builds for `https://pinkmoonrecords.co.uk` with an empty base path, so pages and assets are at the apex root. `www.pinkmoonrecords.co.uk` is not a second site: once its DNS points at `frozenvisions.github.io` and the Pages custom domain is the apex, GitHub Pages redirects `www` to `https://pinkmoonrecords.co.uk`.
 
-GitHub Pages can only serve static files, so the Pages build leaves out the server-side enquiry route. On the live site the form checks the details and then opens an email to Steven with the note filled in. Phone and email links work as normal.
+GitHub Pages can only serve static files. The form posts to FormSubmit from the browser, so Steven receives the note at diotima2003@yahoo.co.uk without a server on the Pages site. Phone and email links sit beside the form as a fallback.
 
 ## Blog
 

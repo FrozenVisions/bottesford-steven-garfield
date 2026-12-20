@@ -2,13 +2,14 @@
 title: Getting ready for a record collection buyer Leicester
 seoTitle: Record Collection Buyer Leicester | Pink Moon Records
 date: 2026-11-19
+place: leicester
 image: /images/holding-record.webp
 imageAlt: A person holding a vinyl album in its sleeve, with more records stacked on a shelf behind, by cottonbro studio on Pexels
 description: Record collection buyer Leicester. I am Steven Gee of Pink Moon Records. How to prepare vinyl before I visit your home, and what I look at in a collection.
 summary: If you are looking for a record collection buyer in Leicester, you can start with the records as they are. I am Steven Gee, and I will come to your home to view them.
 ---
 
-If you are looking for a record collection buyer Leicester, you can start with the records as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Leicester is in Leicestershire, about 25.3 miles south-west of Bottesford in a straight line. It is the furthest town on these pages, and it sits inside the roughly 30 miles where I buy record collections. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
+If you are looking for a record collection buyer Leicester, you can start with the records as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Leicester is in Leicestershire, about 25.3 miles south-west of Bottesford in a straight line. It sits inside the roughly 50 miles where I buy record collections. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
 
 If you want to sell a record collection in Leicester, the useful work is small. Most of it is knowing what you can leave undone.
 
@@ -72,5 +73,7 @@ This is enough:
 ## Email me first
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/leicester/#contact) and the note comes straight to me.
 
 You can write that you want a record collection buyer Leicester, then give me a rough idea of what is there, or attach a few photos. Use the [contact section on the home page](/#contact), or the page for [selling vinyl records in Leicester](/sell-vinyl-records/leicester/). I will not ask you to bring the records to a counter. There is no shop. I come to your home, and I view the records there.

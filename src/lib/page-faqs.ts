@@ -23,7 +23,7 @@ export function areaFaqs(placeName: string, county: string): FaqItem[] {
     },
     {
       question: `How do I get in touch from ${placeName}?`,
-      answer: `Email is best: ${contact.email}. I am happy to take a phone call too, on ${contact.phoneDisplay}. Tell me you are in ${placeName}.`,
+      answer: `Use the form on this page, or email ${contact.email}. I am happy to take a phone call too, on ${contact.phoneDisplay}. Tell me you are in ${placeName}.`,
     },
   ]
 }
@@ -42,7 +42,7 @@ export function blogFaqs(): FaqItem[] {
     },
     {
       question: "How do I contact Steven Gee?",
-      answer: `Email is best: ${contact.email}. I am happy to take a phone call too, on ${contact.phoneDisplay}. My card is also on the Post Office notice board in the High Street, Bottesford.`,
+      answer: `Use the form, or email ${contact.email}. I am happy to take a phone call too, on ${contact.phoneDisplay}. My card is also on the Post Office notice board in the High Street, Bottesford.`,
     },
   ]
 }

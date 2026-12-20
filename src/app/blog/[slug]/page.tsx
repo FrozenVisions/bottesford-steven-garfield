@@ -1,6 +1,7 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { BlogEnquiry } from "@/components/blog-enquiry"
 import { FaqList, faqJsonLd } from "@/components/faq-list"
 import { Photo } from "@/components/photo"
 import { SiteFooter, SiteHeader } from "@/components/site-chrome"
@@ -93,6 +94,7 @@ export default async function BlogPostPage(props: PageProps<"/blog/[slug]">) {
             <h1 className="text-4xl leading-[1.05] text-balance sm:text-5xl">{post.title}</h1>
             <p className="text-lg leading-8">{post.summary}</p>
           </header>
+          <BlogEnquiry place={post.place} />
           {post.image ? (
             <Photo
               src={post.image}

@@ -38,6 +38,8 @@ A house being emptied is seldom only rock. Tell me about all of your records. I 
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
 
+If you would rather not open your own email app, use the [quote form](/#contact) and the note comes straight to me.
+
 When you write, tell me where you are, and whether this is a house being cleared, a move to somewhere smaller, or records you have inherited. A rough idea of what you have is enough. A few photos are enough too: the shelves, the boxes, or a sleeve if one happens to be on top. No full list is needed, because I can stand in the room and look.
 
 I have also written about [selling a record collection](/blog/selling-a-record-collection-near-bottesford/), and about [clearing a house or records you have inherited](/blog/clearing-or-inheriting-records-near-bottesford/).

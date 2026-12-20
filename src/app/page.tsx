@@ -1,8 +1,10 @@
+import { EmailLink } from "@/components/email-link"
 import { EnquiryForm } from "@/components/enquiry-form"
 import { FaqList } from "@/components/faq-list"
 import { SectionRule } from "@/components/druid-ornaments"
 import { SiteHeader } from "@/components/site-chrome"
 import { HowItWorks } from "@/components/how-it-works"
+import { MobileActions } from "@/components/mobile-actions"
 import { Photo } from "@/components/photo"
 import { PhotoCredits } from "@/components/photo-credits"
 import { buttonVariants } from "@/components/ui/button"
@@ -40,26 +42,26 @@ export default function Home() {
 
       <main className="mx-auto flex w-full max-w-5xl flex-col gap-20 px-5 pt-5 pb-28 sm:pt-6 sm:pb-20">
         <section className="grid items-center gap-4 rounded-3xl border border-border bg-card p-3 shadow-sm sm:gap-5 sm:p-4 md:grid-cols-[0.9fr_1.1fr]">
-          <Photo src="/images/record-bins.webp" alt="Rows of vinyl records in boxes" className="order-first aspect-[4/3] w-full rounded-2xl object-cover md:aspect-[4/5]" sizes="(min-width: 768px) 420px, 100vw" priority />
+          <Photo src="/images/record-bins.webp" alt="Rows of vinyl records in boxes" className="order-last aspect-[4/3] w-full rounded-2xl object-cover md:order-none md:aspect-[4/5]" sizes="(min-width: 768px) 420px, 100vw" priority />
           <div className="flex flex-col gap-3">
+            <p className="text-xs font-semibold tracking-[0.12em] uppercase sm:text-sm">
+              Vinyl buyer · Bottesford · Vale of Belvoir
+            </p>
             <h1 className="text-2xl leading-[1.1] text-balance uppercase sm:text-4xl">
-              I buy vinyl collections
+              Pink Moon buys vinyl record collections
             </h1>
             <p className="max-w-xl text-base leading-6 text-muted-foreground">
-              I am Steven Gee. If you want to sell vinyl records, I will come to
-              your home and view them. Rock from the nineteen-sixties and
-              seventies is what I have loved longest. Other records are welcome
-              too.
+              I am Steven Gee. There is no shop. If you want to sell your records, I come to your home, within 50 miles of Bottesford, and I make you an offer.
             </p>
             <div className="flex flex-col gap-2 sm:flex-row">
-              <a href={`mailto:${contact.email}`} className={callClass}>
-                Email me
+              <a href="#contact" className={callClass}>
+                Sell your records
               </a>
               <a
                 href={contact.phoneHref}
                 className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-10 px-4 text-sm")}
               >
-                Or call {contact.phoneDisplay}
+                Call {contact.phoneDisplay}
               </a>
             </div>
           </div>
@@ -99,10 +101,9 @@ export default function Home() {
           <article className="overflow-hidden rounded-2xl border-2 border-foreground bg-card">
             <Photo src="/images/record-shelves.webp" alt="Shelves of records in many styles" className="aspect-[4/3] w-full object-cover" sizes="(min-width: 768px) 320px, 100vw" />
             <div className="p-5">
-            <h2 className="text-2xl uppercase">Whatever else belongs with me</h2>
+            <h2 className="text-2xl uppercase">LPs, 12-inch and 7-inch</h2>
             <p className="mt-3 leading-7 text-muted-foreground">
-              I am a vinyl collection buyer, so other records are welcome too.
-              If you have them, I would like to come and see them.
+              Rock, soul, jazz, indie, punk and reggae. A collection that fills a house, a house clearance, or records you have inherited.
             </p>
             </div>
           </article>
@@ -120,6 +121,9 @@ export default function Home() {
           <h2 id="wanted" className="text-3xl sm:text-4xl">
             What I am hoping to find
           </h2>
+          <p className="mt-4 max-w-2xl leading-7 text-muted-foreground">
+            I buy LPs, 12-inch singles and 7-inch singles: rock, soul, jazz, indie, punk and reggae. House clearances and inherited collections are welcome.
+          </p>
           <p className="mt-4 max-w-2xl leading-7 text-muted-foreground">
             The records wanted first are late 1960s and early 1970s rock LPs,
             singles and box sets: {wanted.styles.join(", ")}. Original UK
@@ -156,9 +160,10 @@ export default function Home() {
         <section id="places" className="flex max-w-3xl flex-col gap-4">
           <h2 className="text-3xl sm:text-4xl">Where I will come</h2>
           <p className="leading-7 text-muted-foreground">
-            I buy record collections within about 30 miles of Bottesford.
+            I buy record collections within about 50 miles of Bottesford, including Nottingham, Leicester, Lincoln, Derby, Peterborough, Grantham, Newark-on-Trent, Sleaford, Stamford, Melton Mowbray, Loughborough, Mansfield, Oakham, Boston, Spalding, Chesterfield and Worksop.
+            I cover the villages around those towns as well.
             I will come nearby for a few records, and any distance for a good collection.
-            I cover the surrounding villages as well. See <Link href="/sell-vinyl-records" className="underline underline-offset-4">every place with its own page</Link>.
+            See <Link href="/sell-vinyl-records" className="underline underline-offset-4">every place with its own page</Link>.
           </p>
           <ul className="flex flex-wrap gap-3">
             {featuredPlaces.map((place) => (
@@ -178,23 +183,20 @@ export default function Home() {
 
         <section id="contact" className="grid grid-cols-1 gap-8 [&>*]:min-w-0 rounded-3xl border border-border bg-card p-5 sm:p-8 lg:grid-cols-[0.8fr_1.2fr]">
           <div>
-            <h2 className="text-3xl sm:text-4xl">Email me, or ring</h2>
+            <h2 className="text-3xl sm:text-4xl">Get a quote</h2>
             <p className="mt-4 leading-7 text-muted-foreground">
-              Email is best:{" "}
-              <a className="text-foreground underline decoration-primary underline-offset-4 break-all" href={`mailto:${contact.email}`}>
-                {contact.email}
+              Tell me what you have. A phone number or an email is enough. No full list is needed, as I can come round and look. My card is also on the notice board at {site.hall}.
+            </p>
+            <p className="mt-3 leading-7">
+              <a className="underline decoration-primary underline-offset-4" href={contact.phoneHref}>
+                Call {contact.phoneDisplay}
               </a>
-              . I am happy to take a phone call too, on{" "}
-              <a className="text-foreground underline decoration-primary underline-offset-4" href={contact.phoneHref}>
-                {contact.phoneDisplay}
-              </a>
-              . Give me a rough idea of what is in the collection, or attach a
-              few photos to the email. No full list is needed, as I can come
-              round and look. Tell me your location, too. My card is also on the notice board at {site.hall}.
+              <br />
+              <EmailLink />
             </p>
           </div>
           <div className="min-w-0 rounded-2xl border border-border bg-background p-4 sm:p-7">
-            <EnquiryForm />
+            <EnquiryForm defaultPlace="Bottesford" pageLabel="Home" pagePath="/" />
           </div>
         </section>
         <Photo src="/images/record-shop-crates.webp" alt="Crates of records" className="aspect-[16/7] w-full rounded-3xl object-cover" />
@@ -216,11 +218,7 @@ export default function Home() {
         </div>
       </footer>
 
-      <div className="fixed inset-x-0 bottom-0 z-20 border-t border-border bg-background/95 p-3 backdrop-blur sm:hidden">
-        <a href={`mailto:${contact.email}`} className={cn(callClass, "w-full")}>
-          Email me
-        </a>
-      </div>
+      <MobileActions quoteHref="#contact" />
     </>
   )
 }

@@ -9,6 +9,7 @@
     "postbuild": "tsx scripts/redirects.ts --write-html",
     "start": "next start",
     "lint": "eslint",
+    "test": "tsx --test src/lib/*.test.ts",
     "indexnow": "tsx scripts/indexnow.ts"
   },
   "dependencies": {
