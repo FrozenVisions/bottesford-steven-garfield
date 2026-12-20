@@ -1,4 +1,4 @@
-import { placeSlug, townPages } from "@/lib/places"
+import { coverageMiles, origin, placeSlug, townPages } from "@/lib/places"
 import { absoluteUrl, contact, faqs, seo, site, siteUrl } from "@/lib/site"
 
 export function structuredData() {
@@ -47,6 +47,15 @@ export function structuredData() {
           addressCountry: "GB",
         },
         areaServed: [
+          {
+            "@type": "GeoCircle",
+            geoMidpoint: {
+              "@type": "GeoCoordinates",
+              latitude: origin.lat,
+              longitude: origin.lon,
+            },
+            geoRadius: `${coverageMiles} mi`,
+          },
           { "@type": "Place", name: "Bottesford, Leicestershire" },
           { "@type": "Place", name: "Vale of Belvoir" },
           ...townPages().map((place) => ({

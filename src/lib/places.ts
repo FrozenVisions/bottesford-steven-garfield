@@ -13,6 +13,9 @@ export const origin = {
   lon: -0.8017767,
 }
 
+/** Straight-line miles from Bottesford. Town pages stay inside this round. */
+export const coverageMiles = 50
+
 export const insidePlaces: Place[] = [
   { name: "Easthorpe", county: "Leicestershire", miles: 1.18, bearing: 118 },
   { name: "Muston", county: "Leicestershire", miles: 1.5, bearing: 112 },
@@ -122,9 +125,16 @@ export const outsidePlaces: Place[] = [
   { name: "Sleaford", county: "Lincolnshire", miles: 16.8, bearing: 76 },
   { name: "Oakham", county: "Leicestershire", miles: 18.93, bearing: 171 },
   { name: "Loughborough", county: "Leicestershire", miles: 20.59, bearing: 236 },
+  { name: "Mansfield", county: "Nottinghamshire", miles: 21.55, bearing: 311 },
   { name: "Lincoln", county: "Lincolnshire", miles: 22.63, bearing: 29 },
   { name: "Stamford", county: "Lincolnshire", miles: 24.11, bearing: 146 },
   { name: "Leicester", county: "Leicestershire", miles: 25.25, bearing: 213 },
+  { name: "Derby", county: "Derbyshire", miles: 28.13, bearing: 268 },
+  { name: "Worksop", county: "Nottinghamshire", miles: 28.39, bearing: 332 },
+  { name: "Spalding", county: "Lincolnshire", miles: 29.1, bearing: 111 },
+  { name: "Boston", county: "Lincolnshire", miles: 32.47, bearing: 85 },
+  { name: "Chesterfield", county: "Derbyshire", miles: 32.72, bearing: 308 },
+  { name: "Peterborough", county: "Cambridgeshire", miles: 34.6, bearing: 137 },
 ]
 
 export function formatMiles(miles: number) {
@@ -181,6 +191,13 @@ export const townPageNames = [
   "Lincoln",
   "Stamford",
   "Leicester",
+  "Mansfield",
+  "Derby",
+  "Worksop",
+  "Spalding",
+  "Boston",
+  "Chesterfield",
+  "Peterborough",
 ] as const
 
 export function allPlaces() {

@@ -20,11 +20,12 @@ export const site = {
 }
 
 export const seo = {
-  title: "Pink Moon Records | I buy vinyl record collections | Steven Gee",
+  title: "Sell Your Vinyl Records | Pink Moon Buys Collections",
   description:
-    "I am Steven Gee of Pink Moon Records. I buy vinyl record collections for my own shelves, especially 1960s and 1970s rock, and other records, from your home.",
+    "Sell your vinyl records to Steven Gee. Pink Moon Records buys LP, 12-inch and 7-inch collections at your home, within 50 miles of Bottesford. I come to you.",
   keywords: [
     "sell vinyl records",
+    "sell my record collection",
     "record buyer",
     "vinyl collection buyer",
     "sell my records",
@@ -33,6 +34,7 @@ export const seo = {
     "1970s rock vinyl",
     "Pink Moon Records",
     "Steven Gee",
+    "Bottesford",
   ],
 }
 
@@ -55,12 +57,17 @@ export const faqs = [
   {
     question: "Can I sell my records to you?",
     answer:
-      "Yes. Email me or ring, tell me where you are, and I will come and look. Anywhere nearby is fine for a few records, and I will travel any distance for a good collection.",
+      "Yes. Use the form, email me, or ring. Tell me where you are. I come within about 50 miles of Bottesford, and I will travel any distance for a good collection.",
+  },
+  {
+    question: "What vinyl will you buy?",
+    answer:
+      "LPs, 12-inch singles and 7-inch singles. Rock first, especially the 1960s and 1970s, and also soul, jazz, indie, punk and reggae. A collection that fills a house, a house clearance, or records you have inherited: tell me about all of it.",
   },
   {
     question: "How do I contact Steven Gee?",
     answer:
-      "Email is best: diotima2003@yahoo.co.uk. I am happy to take a phone call too, on 07359 456528. A rough idea of what is in the collection, or a few photos attached to the email, is plenty. No full list is needed, as I can come round and look. My card is also on the Post Office notice board in the High Street, Bottesford.",
+      "Use the form on this page, or email diotima2003@yahoo.co.uk. I am happy to take a phone call too, on 07359 456528. A rough idea of what is in the collection is plenty. No full list is needed, as I can come round and look. My card is also on the Post Office notice board in the High Street, Bottesford.",
   },
 ]
 

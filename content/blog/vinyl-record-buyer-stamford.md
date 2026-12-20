@@ -2,12 +2,13 @@
 title: Looking for a vinyl record buyer Stamford
 seoTitle: Find a Vinyl Record Buyer Stamford | Pink Moon Records
 date: 2026-11-30
+place: stamford
 image: /images/record-bins.webp
 imageAlt: Rows of vinyl records standing in bins, with more albums on the wall behind, by Mick Haupt on Pexels
 description: Vinyl record buyer Stamford. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records there.
 ---
 
-If you want a vinyl record buyer Stamford, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Stamford is in Lincolnshire, about 24.1 miles south-east of Bottesford in a straight line. Oakham is closer to me, and more due south. I buy record collections within about 30 miles of Bottesford. Stamford is inside that. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
+If you want a vinyl record buyer Stamford, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Stamford is in Lincolnshire, about 24.1 miles south-east of Bottesford in a straight line. Oakham is closer to me, and more due south. I buy record collections within about 50 miles of Bottesford. Stamford is inside that. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
 
 [Stamford](/sell-vinyl-records/stamford/) already has a short page, for selling vinyl records in the town. This note is for a whole collection, when you want one person to look at the lot. There is no counter. I come to the house.
 
@@ -50,5 +51,7 @@ This is enough:
 ## Email me first
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/stamford/#contact) and the note comes straight to me.
 
 You can write that you want a vinyl record buyer Stamford, then give me a rough idea of what is there, or attach a few photos. Use the [contact section on the home page](/#contact), or the page for [selling vinyl records in Stamford](/sell-vinyl-records/stamford/). I will not ask you to bring the records to a counter. There is no shop. I come to your home, and I view the records there.

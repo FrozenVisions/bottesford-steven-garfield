@@ -2,6 +2,7 @@
 title: How to sell my record collection Grantham
 seoTitle: Sell My Record Collection Grantham | Pink Moon Records
 date: 2026-11-15
+place: grantham
 image: /images/record-bins.webp
 imageAlt: Rows of vinyl records in boxes
 description: How to sell my record collection Grantham. I am Steven Gee of Pink Moon Records. I buy vinyl records and will come to your home to look at the collection.
@@ -36,5 +37,7 @@ There is a page for [selling vinyl records in Grantham](/sell-vinyl-records/gran
 ## Email me first
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/grantham/#contact) and the note comes straight to me.
 
 When you write, tell me you are in Grantham, or name the village. Give me a rough idea of what is in the collection, or attach a few photos. No full list is needed, as I can come round and look.

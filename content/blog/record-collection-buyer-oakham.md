@@ -2,12 +2,13 @@
 title: Record collection buyer Oakham: selling your records to Pink Moon Records
 seoTitle: Record Collection Buyer Oakham | Pink Moon Records
 date: 2026-12-03
+place: oakham
 image: /images/record-shop-crates.webp
 imageAlt: A record shop aisle lined with bins of vinyl, with soul and Motown dividers along the right-hand side, by Mick Haupt on Pexels
 description: Record collection buyer Oakham. I am Steven Gee of Pink Moon Records. Tell me about the whole collection. I will come to your home and view the records there.
 ---
 
-If you want a record collection buyer Oakham, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Oakham is about 18.9 miles south of Bottesford in a straight line. Melton Mowbray is also south, and closer. I buy record collections within about 30 miles of Bottesford, and Oakham is inside that. For a good collection I will travel any distance. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
+If you want a record collection buyer Oakham, the records can stay as they are. I am Steven Gee. I live in Bottesford, NG13, in the Vale of Belvoir. Pink Moon Records is just me. There is no shop, and this is not a business. I buy vinyl for my own shelves. Oakham is about 18.9 miles south of Bottesford in a straight line. Melton Mowbray is also south, and closer. I buy record collections within about 50 miles of Bottesford, and Oakham is inside that. For a good collection I will travel any distance. I will come and see the records in the comfort of your own home. I would rather view them there than have them posted to me.
 
 [Oakham](/sell-vinyl-records/oakham/) already has a short page, for selling vinyl records in the town. This note is for a whole collection, when you want one person to look at the lot. There is no counter. I come to the house.
 
@@ -58,5 +59,7 @@ This is enough:
 ## Email me first
 
 Email is best: [diotima2003@yahoo.co.uk](mailto:diotima2003@yahoo.co.uk). I am happy to take a phone call too, on [07359 456528](tel:+447359456528). My card is also on the notice board at the Post Office in the High Street, Bottesford.
+
+If you would rather not open your own email app, use the [quote form](/sell-vinyl-records/oakham/#contact) and the note comes straight to me.
 
 You can write that you want a record collection buyer Oakham, then give me a rough idea of what is there, or attach a few photos. Use the [contact section on the home page](/#contact), or the page for [selling vinyl records in Oakham](/sell-vinyl-records/oakham/). I will not ask you to bring the records to a counter. There is no shop. I come to your home, and I view the records there.

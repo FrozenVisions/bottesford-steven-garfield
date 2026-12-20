@@ -1,6 +1,7 @@
 import fs from "node:fs"
 import path from "node:path"
 import { marked } from "marked"
+import { placeBySlug } from "@/lib/places"
 
 export type BlogPost = {
   slug: string
@@ -10,6 +11,7 @@ export type BlogPost = {
   description: string
   image?: string
   imageAlt?: string
+  place?: string
   html: string
 }
 
@@ -46,6 +48,9 @@ export function getAllPosts(): BlogPost[] {
       if (data.description.length < 150 || data.description.length > 160) {
         throw new Error(`content/blog/${file} description is ${data.description.length} characters; aim for 150–160`)
       }
+      if (data.place && !placeBySlug(data.place)) {
+        throw new Error(`content/blog/${file} place "${data.place}" is not a town with a page`)
+      }
       return {
         slug,
         title: data.title,
@@ -54,6 +59,7 @@ export function getAllPosts(): BlogPost[] {
         description: data.description,
         image: data.image || undefined,
         imageAlt: data.imageAlt || undefined,
+        place: data.place || undefined,
         html: marked.parse(body, { async: false }) as string,
       }
     })

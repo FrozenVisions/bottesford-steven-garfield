@@ -1,8 +1,11 @@
 import type { Metadata } from "next"
 import Link from "next/link"
 import { SiteFooter, SiteHeader } from "@/components/site-chrome"
+import { buttonVariants } from "@/components/ui/button"
 import { formatDate, getAllPosts } from "@/lib/blog"
+import { contact } from "@/lib/site"
 import { socialMetadata } from "@/lib/social"
+import { cn } from "cn"
 
 const title = "I Buy Vinyl Record Collections | Pink Moon Records"
 const description =
@@ -37,12 +40,22 @@ export default function BlogIndex() {
             I am Steven Gee. These are short notes on selling a vinyl collection, and on records from a house being cleared.
           </p>
           <p className="leading-7 text-muted-foreground">
-            Pages for{" "}
+            I buy collections within about 50 miles of Bottesford. Pages for{" "}
             <Link href="/sell-vinyl-records/grantham" className="underline underline-offset-4">Grantham</Link>,{" "}
-            <Link href="/sell-vinyl-records/newark-on-trent" className="underline underline-offset-4">Newark</Link> and{" "}
-            <Link href="/sell-vinyl-records/bingham" className="underline underline-offset-4">Bingham</Link>
-            , and the <Link href="/#places" className="underline underline-offset-4">other places I visit</Link>.
+            <Link href="/sell-vinyl-records/newark-on-trent" className="underline underline-offset-4">Newark</Link>,{" "}
+            <Link href="/sell-vinyl-records/lincoln" className="underline underline-offset-4">Lincoln</Link>,{" "}
+            <Link href="/sell-vinyl-records/nottingham" className="underline underline-offset-4">Nottingham</Link> and{" "}
+            <Link href="/sell-vinyl-records/stamford" className="underline underline-offset-4">Stamford</Link>
+            , and the <Link href="/sell-vinyl-records" className="underline underline-offset-4">other places I visit</Link>.
           </p>
+          <div className="flex flex-col gap-2 sm:flex-row">
+            <Link href="/#contact" className={cn(buttonVariants({ size: "lg" }), "h-11 px-4 text-sm")}>
+              Get a quote
+            </Link>
+            <a href={contact.phoneHref} className={cn(buttonVariants({ size: "lg", variant: "outline" }), "h-11 px-4 text-sm")}>
+              Call {contact.phoneDisplay}
+            </a>
+          </div>
         </section>
         {posts.length === 0 ? (
           <p>No posts yet.</p>
